@@ -1,0 +1,14 @@
+2026-07-15 07:37:14,516 [INFO] Starting fetch of 6 URLs
+2026-07-15 07:37:15,707 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_customer.csv
+2026-07-15 07:37:15,884 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_store.csv
+2026-07-15 07:37:15,885 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_date.csv
+2026-07-15 07:37:15,887 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_product.csv
+2026-07-15 07:37:15,888 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_sales.csv
+2026-07-15 07:37:15,890 [INFO] Requesting https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_returns.csv
+2026-07-15 07:37:16,163 [INFO] Saved dim_customer.csv (3695 bytes) -> C:\Projetos\CLAUDE_CODE_FULL_COURSE\.claude\skills\FetchAPI\data\2026-07-15_07-37-14\dim_customer.csv
+2026-07-15 07:37:16,193 [INFO] Saved dim_product.csv (648 bytes) -> C:\Projetos\CLAUDE_CODE_FULL_COURSE\.claude\skills\FetchAPI\data\2026-07-15_07-37-14\dim_product.csv
+2026-07-15 07:37:16,203 [INFO] Saved fact_returns.csv (6612 bytes) -> C:\Projetos\CLAUDE_CODE_FULL_COURSE\.claude\skills\FetchAPI\data\2026-07-15_07-37-14\fact_returns.csv
+2026-07-15 07:37:16,205 [INFO] Saved dim_store.csv (441 bytes) -> C:\Projetos\CLAUDE_CODE_FULL_COURSE\.claude\skills\FetchAPI\data\2026-07-15_07-37-14\dim_store.csv
+2026-07-15 07:37:16,212 [INFO] Saved dim_date.csv (6708 bytes) -> C:\Projetos\CLAUDE_CODE_FULL_COURSE\.claude\skills\FetchAPI\data\2026-07-15_07-37-14\dim_date.csv
+2026-07-15 07:37:16,250 [INFO] Saved fact_sales.csv (335457 bytes) -> C:\Projetos\CLAUDE_CODE_FULL_COURSE\.claude\skills\FetchAPI\data\2026-07-15_07-37-14\fact_sales.csv
+2026-07-15 07:37:16,254 [INFO] Completed. 6/6 files saved successfully.
